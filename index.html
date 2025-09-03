@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vintage Photo Booth</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Vintage Photo Booth</h1>
+    <p>Upload your photo, add vintage vibes, and download!</p>
+  </header>
+
+  <main>
+    <!-- Upload -->
+    <input type="file" id="upload" accept="image/*">
+
+    <!-- Canvas -->
+    <canvas id="canvas"></canvas>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+      <button onclick="applyFilter('none')">Original</button>
+      <button onclick="applyFilter('sepia')">Sepia</button>
+      <button onclick="applyFilter('grayscale')">Grayscale</button>
+      <button onclick="applyFilter('vintage')">Vintage</button>
+    </div>
+
+    <!-- Download -->
+    <button id="download">Download Photo</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
